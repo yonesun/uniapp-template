@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "usingComponents": {
+    "u-transition": "../../node-modules/uview-pro/components/u-transition/u-transition",
+    "u-navbar": "../../node-modules/uview-pro/components/u-navbar/u-navbar",
+    "app-tabbar": "../app-tabbar/app-tabbar"
+  }
+}

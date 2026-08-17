@@ -1,0 +1,8 @@
+allowBuilds:
+  '@uni-helper/unocss-preset-uni': true
+  bufferutil: true
+  core-js: true
+  esbuild: true
+  vue-demi: true
+overrides:
+  unconfig: 7.3.2

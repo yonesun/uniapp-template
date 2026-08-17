@@ -1,0 +1,6 @@
+{
+  "usingComponents": {
+    "u-toast": "../../node-modules/uview-pro/components/u-toast/u-toast",
+    "app-page": "../../components/app-page/app-page"
+  }
+}

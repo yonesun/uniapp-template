@@ -1,0 +1,1 @@
+<view wx:if="{{a}}" class="{{['u-loading', 'data-v-9666de9c', b, c]}}" style="{{d}}"></view>

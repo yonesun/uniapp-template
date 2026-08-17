@@ -1,0 +1,1 @@
+<u-config-provider u-s="{{['d']}}" u-i="36365db6-0" bind:__l="__l"><slot/><u-toast wx:if="{{a}}" u-i="36365db6-1,36365db6-0" bind:__l="__l" u-p="{{a}}"/></u-config-provider>

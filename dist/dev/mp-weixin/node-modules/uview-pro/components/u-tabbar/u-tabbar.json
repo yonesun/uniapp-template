@@ -1,0 +1,7 @@
+{
+  "component": true,
+  "usingComponents": {
+    "u-badge": "../u-badge/u-badge",
+    "u-icon": "../u-icon/u-icon"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "usingComponents": {
+    "u-icon": "../u-icon/u-icon",
+    "u-loading": "../u-loading/u-loading",
+    "u-mask": "../u-mask/u-mask"
+  }
+}

@@ -1,0 +1,1 @@
+<global-root-view class="data-v-0cd09a48" u-s="{{['d']}}" u-i="0cd09a48-0" bind:__l="__l"><app-page wx:if="{{a}}" class="data-v-0cd09a48" u-s="{{['d']}}" u-i="0cd09a48-1,0cd09a48-0" bind:__l="__l" u-p="{{a}}"><view class="app-container data-v-0cd09a48"> 欢迎你 </view></app-page></global-root-view>

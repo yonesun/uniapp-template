@@ -1,0 +1,1 @@
+<view wx:if="{{a}}" ref="rootRef" class="{{['u-transition', 'data-v-de290b1d', b, c]}}" style="{{d}}" bindanimationstart="{{e}}" bindanimationend="{{f}}"><slot/></view>

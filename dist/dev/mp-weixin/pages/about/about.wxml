@@ -1,0 +1,1 @@
+<global-root-view class="data-v-b5177f87" u-s="{{['d']}}" u-i="b5177f87-0" bind:__l="__l"><app-page wx:if="{{b}}" class="data-v-b5177f87" u-s="{{['d']}}" u-i="b5177f87-1,b5177f87-0" bind:__l="__l" u-p="{{b}}"><view class="about-page data-v-b5177f87"><u-toast class="r data-v-b5177f87" u-r="uToastRef" u-i="b5177f87-2,b5177f87-1" bind:__l="__l"/></view></app-page></global-root-view>

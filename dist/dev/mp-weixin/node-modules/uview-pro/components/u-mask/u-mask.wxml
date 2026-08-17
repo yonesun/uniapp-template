@@ -1,0 +1,1 @@
+<view hover-stop-propagation style="{{a}}" bindtap="{{b}}" catchtouchmove="{{c}}" class="{{['u-mask', 'data-v-db7121f0', d, e]}}"><slot/></view>
